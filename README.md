@@ -12,5 +12,5 @@ firmware, boot architecture, and hardware interfaces.
 
 - Reproducible builds and automated testing.
 - Low-level debugging and root cause analysis.
-- Hardware-aware development and validation.
+- QEMU-based validation and hardware-aware development.
 - System reliability and maintainable architecture.
