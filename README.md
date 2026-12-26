@@ -1,10 +1,7 @@
 
-I develop low-level software focused on Linux systems,
-embedded platforms, firmware, and hardware interfaces.
-
-My work spans system initialization, kernel-level
-development, device drivers, and reliable software
-for resource-constrained environments.
+I engineer low-level software for Linux-based
+systems, focusing on kernel development,
+firmware, boot architecture, and hardware interfaces.
 
 ### Technical Focus
 
@@ -17,10 +14,3 @@ for resource-constrained environments.
 - Low-level debugging and root cause analysis.
 - Hardware-aware development and validation.
 - System reliability and maintainable architecture.
-
-### Beyond GitHub
-
-Exploring systems engineering, firmware development,
-and low-level computing.
-
-[Hugging Face](https://huggingface.co/mohammed-abdelghani)
