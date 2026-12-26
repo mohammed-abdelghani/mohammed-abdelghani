@@ -1,34 +1,26 @@
-### Embedded Linux & Systems Software Engineer
 
-I build low-level software focused on Linux systems,
-firmware engineering, boot architecture, and hardware
-interfaces.
+I develop low-level software focused on Linux systems,
+embedded platforms, firmware, and hardware interfaces.
 
-**Core Areas**
+My work spans system initialization, kernel-level
+development, device drivers, and reliable software
+for resource-constrained environments.
 
-- Embedded Linux & Linux Kernel Development
-- Device Drivers & Firmware Engineering
-- Bootloaders & System Initialization
-- Rust Systems Programming
-- Android Kernel & SoC Software
+### Technical Focus
 
-**Engineering Approach**
+`C` `Rust` `Embedded Linux` `Linux Kernel`
+`Firmware` `Bootloaders` `Android Kernel` `SoC Software`
 
-I prioritize reproducible builds, automated testing,
-low-level debugging, and transparent validation.
+### Engineering Practices
 
-**Selected Engineering Work**
+- Reproducible builds and automated testing.
+- Low-level debugging and root cause analysis.
+- Hardware-aware development and validation.
+- System reliability and maintainable architecture.
 
-My pinned repositories showcase work in:
-- Custom Linux drivers and firmware
-- Rust-based bootloader architecture
-- Reliable multicast firmware delivery
-- Linux-native bootable USB tooling
+### Beyond GitHub
 
-**Technologies**
-
-`C` `Rust` `Linux` `Git` `QEMU` `Kernel Development`
-
-**Elsewhere**
+Exploring systems engineering, firmware development,
+and low-level computing.
 
 [Hugging Face](https://huggingface.co/mohammed-abdelghani)
